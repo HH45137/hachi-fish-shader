@@ -1,0 +1,10 @@
+option.SHARPENING=锐化
+value.SHARPENING.0=关闭
+value.SHARPENING.1=非锐化Mask
+value.SHARPENING.2=对比度自适应锐化
+
+option.CAS_AMOUNT=对比度自适应锐化强度
+
+option.SHADOWS=阴影
+value.SHADOWS.0=关闭
+value.SHADOWS.1=开启
